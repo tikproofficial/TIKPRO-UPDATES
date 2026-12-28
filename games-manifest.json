@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T19:09:31.257Z",
+  "generatedAt": "2026-12-28T19:16:17.293Z",
   "games": [
     {
       "id": "tik-mopa",
@@ -8,7 +8,7 @@
       "version": "1.0.3",
       "entry": "index.html",
       "downloadUrl": "https://github.com/tikproofficial/TIKPRO-UPDATES/releases/download/v1.5.0/tik-mopa-1.0.3.zip",
-      "sha256": "93916319997c994fac90e4be3bdae6eb18eadd936d5a1518cf5c0b872d7e9f67"
+      "sha256": "396b6e4b20b5af09a933936ae6731b55ff4f6eea0153922bb5e62b462a327d11"
     }
   ]
 }
