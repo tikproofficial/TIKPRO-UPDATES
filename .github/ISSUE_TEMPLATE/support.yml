@@ -1,0 +1,52 @@
+name: Soporte técnico TIK-PRO
+description: Comunica un error o problema de funcionamiento.
+title: "[Soporte] "
+labels: ["soporte"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por informar de la incidencia. **No incluyas contraseñas, códigos, claves API, tokens ni enlaces privados.** Este repositorio es público y el contenido puede ser visible para cualquiera.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Categoría
+      options:
+        - Instalación o actualización
+        - Inicio de sesión o cuenta
+        - Juego que no abre
+        - Control LIVE
+        - Overlay u OBS
+        - TIK-PRO Studio
+        - Otro problema
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de TIK-PRO
+      placeholder: Desktop 1.7.0
+  - type: input
+    id: system
+    attributes:
+      label: Sistema o dispositivo
+      placeholder: Windows 11, PC
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del problema
+      description: Explica qué ocurre y qué esperabas que ocurriera.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Mensaje de error
+      description: Copia el texto exacto, si aparece.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      description: Describe los pasos que permiten volver a ver el problema.
