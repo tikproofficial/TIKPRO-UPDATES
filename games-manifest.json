@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:00:48.315Z",
+  "generatedAt": "2026-12-29T21:09:43.959Z",
   "games": [
     {
       "id": "tik-mopa",
       "name": "TIK-MOPA",
       "version": "1.0.9",
       "entry": "index.html",
-      "downloadUrl": "https://github.com/tikproofficial/TIKPRO-UPDATES/releases/download/v1.8.5/tik-mopa-1.0.9.zip",
-      "sha256": "00985cde770ba9c74feb3dc2b0c6b4293fa9392818499d560ca10a44036f46b3"
+      "downloadUrl": "https://github.com/tikproofficial/TIKPRO-UPDATES/releases/download/v1.8.6/tik-mopa-1.0.9.zip",
+      "sha256": "4a69716845e95793e1db492ceb48bea48ee5c326165e964f28367055c2ac9043"
     },
     {
       "id": "fruit-rush",
       "name": "TIK-PRO FRUIT RUSH",
       "version": "1.2.5",
       "entry": "index.html",
-      "downloadUrl": "https://github.com/tikproofficial/TIKPRO-UPDATES/releases/download/v1.8.5/fruit-rush-1.2.5.zip",
-      "sha256": "b98381c8ee4a1d34506eebfa5ac18dff77fb76ad7c79e89b93c91f15c2720b4d"
+      "downloadUrl": "https://github.com/tikproofficial/TIKPRO-UPDATES/releases/download/v1.8.6/fruit-rush-1.2.5.zip",
+      "sha256": "2026dd0c8ef31bebfebec5507a12dd8634fa89fd218922ad6676b4df4b694c61"
     }
   ]
 }
