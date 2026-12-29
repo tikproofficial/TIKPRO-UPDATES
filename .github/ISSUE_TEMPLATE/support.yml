@@ -1,7 +1,6 @@
 name: Soporte técnico TIK-PRO
 description: Comunica un error o problema de funcionamiento.
 title: "[Soporte] "
-labels: ["soporte"]
 body:
   - type: markdown
     attributes:
